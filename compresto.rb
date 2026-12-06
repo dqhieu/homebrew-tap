@@ -5,7 +5,7 @@
 class Compresto < Formula
   desc "Compress videos, images, GIFs and PDFs from the command-line"
   homepage "https://compresto.app"
-  version "0.2.0"
+  version "0.3.0"
 
   depends_on "ffmpeg"
   depends_on "ghostscript"
@@ -15,8 +15,8 @@ class Compresto < Formula
   depends_on "webp"
   depends_on :macos
 
-  url "https://github.com/dqhieu/compresto-cli-releases/releases/download/v0.2.0/compresto_0.2.0_macos.tar.gz"
-  sha256 "bde94b06c75a220ddb141ad7856e8d0fba1f1106508ec358ddf4effa85e9c5e0"
+  url "https://github.com/dqhieu/compresto-cli-releases/releases/download/v0.3.0/compresto_0.3.0_macos.tar.gz"
+  sha256 "b410317e4a6920641893fc59b00f04bfca4c9d34c169746a09b29a810afe5286"
 
   define_method(:install) do
     bin.install "compresto"
@@ -25,8 +25,9 @@ class Compresto < Formula
 
   def caveats
     <<~EOS
-      A Compresto license is required. Sign in once with:
-        compresto auth login
+      A Compresto license or a Setapp membership is required. Sign in once with:
+        compresto auth login            # license key
+        compresto auth login --setapp   # Setapp
     EOS
   end
 
